@@ -1,0 +1,677 @@
+time=2026-01-04T07:20:10.447-06:00 level=INFO source=routes.go:1564 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:4096 OLLAMA_DEBUG:DEBUG OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:/home/nic/.ollama/models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:false ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-01-04T07:20:10.449-06:00 level=INFO source=images.go:493 msg="total blobs: 20"
+time=2026-01-04T07:20:10.449-06:00 level=INFO source=images.go:500 msg="total unused blobs removed: 0"
+time=2026-01-04T07:20:10.450-06:00 level=INFO source=routes.go:1617 msg="Listening on 127.0.0.1:11434 (version 0.13.5-9-gd087e46-dirty)"
+time=2026-01-04T07:20:10.450-06:00 level=DEBUG source=sched.go:120 msg="starting llm scheduler"
+time=2026-01-04T07:20:10.451-06:00 level=INFO source=runner.go:67 msg="discovering available GPUs..."
+time=2026-01-04T07:20:10.452-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 46387"
+time=2026-01-04T07:20:10.452-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:10.806-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=355.728112ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:10.807-06:00 level=DEBUG source=runner.go:124 msg="evaluating which, if any, devices to filter out" initial_count=2
+time=2026-01-04T07:20:10.807-06:00 level=DEBUG source=runner.go:146 msg="verifying if device is supported" library=/usr/lib64/ollama/backends description="NVIDIA GeForce RTX 3080" compute=8.6 id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 pci_id=0000:01:00.0
+time=2026-01-04T07:20:10.807-06:00 level=DEBUG source=runner.go:146 msg="verifying if device is supported" library=/usr/lib64/ollama/backends description="NVIDIA GeForce RTX 3080" compute=8.6 id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 pci_id=0000:01:00.0
+time=2026-01-04T07:20:10.807-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 33883"
+time=2026-01-04T07:20:10.807-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 39937"
+time=2026-01-04T07:20:10.807-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends CUDA_VISIBLE_DEVICES=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 GGML_CUDA_INIT=1
+time=2026-01-04T07:20:10.807-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends CUDA_VISIBLE_DEVICES=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 GGML_CUDA_INIT=1
+time=2026-01-04T07:20:11.119-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=312.625227ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs="map[CUDA_VISIBLE_DEVICES:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 GGML_CUDA_INIT:1]"
+time=2026-01-04T07:20:11.126-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=319.222076ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs="map[CUDA_VISIBLE_DEVICES:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 GGML_CUDA_INIT:1]"
+time=2026-01-04T07:20:11.126-06:00 level=DEBUG source=runner.go:40 msg="GPU bootstrap discovery took" duration=675.629328ms
+time=2026-01-04T07:20:11.126-06:00 level=INFO source=types.go:42 msg="inference compute" id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 filter_id="" library=CUDA compute=8.6 name=CUDA0 description="NVIDIA GeForce RTX 3080" libdirs="" driver=13.1 pci_id=0000:01:00.0 type=discrete total="10.0 GiB" available="8.7 GiB"
+time=2026-01-04T07:20:11.126-06:00 level=INFO source=routes.go:1658 msg="entering low vram mode" "total vram"="10.0 GiB" threshold="20.0 GiB"
+[GIN] 2026/01/04 - 07:20:38 | 200 |      53.005µs |       127.0.0.1 | HEAD     "/"
+time=2026-01-04T07:20:38.080-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.alignment default=32
+[GIN] 2026/01/04 - 07:20:38 | 200 |   16.359509ms |       127.0.0.1 | POST     "/api/show"
+time=2026-01-04T07:20:38.103-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:38.104-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:38.104-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 33835"
+time=2026-01-04T07:20:38.104-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:38.472-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=368.658431ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:38.472-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=368.866495ms
+time=2026-01-04T07:20:38.473-06:00 level=DEBUG source=sched.go:194 msg="updating default concurrency" OLLAMA_MAX_LOADED_MODELS=3 gpu_count=1
+time=2026-01-04T07:20:38.478-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.alignment default=32
+time=2026-01-04T07:20:38.478-06:00 level=DEBUG source=sched.go:211 msg="loading first model" model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.alignment default=32
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_bos_token default=true
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_eos_token default=true
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.separator_token_id default=0
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.moe_every_n_layers default=0
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.normalize_embeddings default=false
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_count default=0
+time=2026-01-04T07:20:38.493-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_used_count default=0
+time=2026-01-04T07:20:38.494-06:00 level=WARN source=server.go:167 msg="requested context size too large for model" num_ctx=8192 n_ctx_train=2048
+time=2026-01-04T07:20:38.494-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --model /home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6 --port 42767"
+time=2026-01-04T07:20:38.494-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:38.494-06:00 level=INFO source=sched.go:443 msg="system memory" total="23.4 GiB" free="17.7 GiB" free_swap="60.7 GiB"
+time=2026-01-04T07:20:38.494-06:00 level=INFO source=sched.go:450 msg="gpu memory" id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 library=CUDA available="8.3 GiB" free="8.7 GiB" minimum="457.0 MiB" overhead="0 B"
+time=2026-01-04T07:20:38.494-06:00 level=INFO source=server.go:755 msg="loading model" "model layers"=13 requested=-1
+time=2026-01-04T07:20:38.507-06:00 level=INFO source=runner.go:1405 msg="starting ollama engine"
+time=2026-01-04T07:20:38.510-06:00 level=INFO source=runner.go:1440 msg="Server listening on 127.0.0.1:42767"
+time=2026-01-04T07:20:38.516-06:00 level=INFO source=runner.go:1278 msg=load request="{Operation:fit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:2048 KvCacheType: NumThreads:6 GPULayers:13[ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Layers:13(0..12)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-01-04T07:20:38.528-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.alignment default=32
+time=2026-01-04T07:20:38.528-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.description default=""
+time=2026-01-04T07:20:38.528-06:00 level=INFO source=ggml.go:136 msg="" architecture=nomic-bert file_type=F16 name=nomic-embed-text-v1.5 description="" num_tensors=112 num_key_values=25
+time=2026-01-04T07:20:38.528-06:00 level=DEBUG source=ggml.go:94 msg="ggml backend load all from path" path=/usr/lib64/ollama
+ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+ggml_cuda_init: found 1 CUDA devices:
+  Device 0: NVIDIA GeForce RTX 3080, compute capability 8.6, VMM: yes, ID: GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393
+load_backend: loaded CUDA backend from /usr/lib64/ollama/libggml-cuda.so
+load_backend: loaded CPU backend from /usr/lib64/ollama/libggml-cpu-x64.so
+time=2026-01-04T07:20:38.728-06:00 level=DEBUG source=ggml.go:94 msg="ggml backend load all from path" path=/usr/lib64/ollama/backends
+ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+ggml_cuda_init: found 1 CUDA devices:
+  Device 0: NVIDIA GeForce RTX 3080, compute capability 8.6, VMM: yes, ID: GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393
+load_backend: loaded CUDA backend from /usr/lib64/ollama/backends/libggml-cuda.so
+load_backend: loaded CPU backend from /usr/lib64/ollama/backends/libggml-cpu-x64.so
+time=2026-01-04T07:20:38.736-06:00 level=INFO source=ggml.go:104 msg=system CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 CPU.2.LLAMAFILE=1 CUDA.0.ARCHS=860 CUDA.0.USE_GRAPHS=1 CUDA.0.PEER_MAX_BATCH_SIZE=128 CUDA.1.ARCHS=860 CUDA.1.USE_GRAPHS=1 CUDA.1.PEER_MAX_BATCH_SIZE=128 compiler=cgo(gcc)
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_bos_token default=true
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_eos_token default=true
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.separator_token_id default=0
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.moe_every_n_layers default=0
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.normalize_embeddings default=false
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_count default=0
+time=2026-01-04T07:20:38.737-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_used_count default=0
+time=2026-01-04T07:20:38.738-06:00 level=WARN source=runner.go:1213 msg="model does not support caching, setting batch size to context length" batch_size=2048
+time=2026-01-04T07:20:39.007-06:00 level=DEBUG source=ggml.go:852 msg="compute graph" nodes=371 splits=4
+time=2026-01-04T07:20:39.021-06:00 level=DEBUG source=ggml.go:852 msg="compute graph" nodes=371 splits=2
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=device.go:240 msg="model weights" device=CUDA0 size="260.9 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=device.go:245 msg="model weights" device=CPU size="44.7 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=device.go:262 msg="compute graph" device=CUDA0 size="256.0 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=device.go:267 msg="compute graph" device=CPU size="6.0 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=device.go:272 msg="total memory" size="567.6 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=server.go:780 msg=memory success=true required.InputWeights=46894080 required.CPU.Graph=6291456 required.CUDA0.ID=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 required.CUDA0.Weights="[18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 46881792]" required.CUDA0.Graph=268435456
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=server.go:974 msg="available gpu" id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 library=CUDA "available layer vram"="8.0 GiB" backoff=0.00 minimum="457.0 MiB" overhead="0 B" graph="256.0 MiB"
+time=2026-01-04T07:20:39.022-06:00 level=DEBUG source=server.go:791 msg="new layout created" layers="13[ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Layers:13(0..12)]"
+time=2026-01-04T07:20:39.022-06:00 level=INFO source=runner.go:1278 msg=load request="{Operation:alloc LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:2048 KvCacheType: NumThreads:6 GPULayers:13[ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Layers:13(0..12)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-01-04T07:20:39.030-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=general.alignment default=32
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_bos_token default=true
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.add_eos_token default=true
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=tokenizer.ggml.separator_token_id default=0
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.moe_every_n_layers default=0
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.normalize_embeddings default=false
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_count default=0
+time=2026-01-04T07:20:39.032-06:00 level=DEBUG source=ggml.go:282 msg="key with type not found" key=nomic-bert.expert_used_count default=0
+time=2026-01-04T07:20:39.033-06:00 level=WARN source=runner.go:1213 msg="model does not support caching, setting batch size to context length" batch_size=2048
+time=2026-01-04T07:20:39.037-06:00 level=DEBUG source=ggml.go:852 msg="compute graph" nodes=371 splits=4
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=ggml.go:852 msg="compute graph" nodes=371 splits=2
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=device.go:240 msg="model weights" device=CUDA0 size="260.9 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=device.go:245 msg="model weights" device=CPU size="44.7 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=device.go:262 msg="compute graph" device=CUDA0 size="256.0 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=device.go:267 msg="compute graph" device=CPU size="6.0 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=device.go:272 msg="total memory" size="567.6 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=server.go:780 msg=memory success=true required.InputWeights=46894080 required.CPU.Graph=6291456 required.CUDA0.ID=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 required.CUDA0.Weights="[18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 18886656 46881792]" required.CUDA0.Graph=268435456
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=server.go:974 msg="available gpu" id=GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 library=CUDA "available layer vram"="8.0 GiB" backoff=0.00 minimum="457.0 MiB" overhead="0 B" graph="256.0 MiB"
+time=2026-01-04T07:20:39.039-06:00 level=DEBUG source=server.go:791 msg="new layout created" layers="13[ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Layers:13(0..12)]"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=runner.go:1278 msg=load request="{Operation:commit LoraPath:[] Parallel:1 BatchSize:512 FlashAttention:Disabled KvSize:2048 KvCacheType: NumThreads:6 GPULayers:13[ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Layers:13(0..12)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=device.go:240 msg="model weights" device=CUDA0 size="260.9 MiB"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=device.go:245 msg="model weights" device=CPU size="44.7 MiB"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=device.go:262 msg="compute graph" device=CUDA0 size="256.0 MiB"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=device.go:267 msg="compute graph" device=CPU size="6.0 MiB"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=device.go:272 msg="total memory" size="567.6 MiB"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=sched.go:517 msg="loaded runners" count=1
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=server.go:1347 msg="waiting for llama runner to start responding"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=ggml.go:482 msg="offloading 12 repeating layers to GPU"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=ggml.go:489 msg="offloading output layer to GPU"
+time=2026-01-04T07:20:39.040-06:00 level=INFO source=ggml.go:494 msg="offloaded 13/13 layers to GPU"
+time=2026-01-04T07:20:39.041-06:00 level=INFO source=server.go:1381 msg="waiting for server to become available" status="llm server loading model"
+time=2026-01-04T07:20:39.041-06:00 level=DEBUG source=server.go:1391 msg="model load progress 0.00"
+time=2026-01-04T07:20:39.292-06:00 level=DEBUG source=server.go:1391 msg="model load progress 0.97"
+CUDA error: invalid argument
+  current device: 0, in function ggml_backend_cuda_buffer_set_tensor at /var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:849
+  cudaMemcpyAsyncReserve((char *)tensor->data + offset, data, size, cudaMemcpyHostToDevice, ((cudaStream_t)0x2))
+CUDA error: invalid argument
+/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:94: CUDA error
+CUDA error: invalid argument
+  current device: 0, in function ggml_backend_cuda_buffer_set_tensor at /var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:849
+  cudaMemcpyAsyncReserve((char *)tensor->data + offset, data, size, cudaMemcpyHostToDevice, ((cudaStream_t)0x2))
+/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:94: CUDA error
+CUDA error: invalid argument
+  current device: 0, in function ggml_backend_cuda_buffer_set_tensor at /var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:849
+  cudaMemcpyAsyncReserve((char *)tensor->data + offset, data, size, cudaMemcpyHostToDevice, ((cudaStream_t)0x2))
+/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:94: CUDA error
+  current device: 0, in function ggml_backend_cuda_buffer_set_tensor at /var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:849
+  cudaMemcpyAsyncReserve((char *)tensor->data + offset, data, size, cudaMemcpyHostToDevice, ((cudaStream_t)0x2))
+/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml/src/ggml-cuda/ggml-cuda.cu:94: CUDA error
+[New LWP 16534]
+[New LWP 16533]
+[New LWP 16532]
+[New LWP 16531]
+[New LWP 16530]
+[New LWP 16529]
+[New LWP 16528]
+[New LWP 16527]
+[New LWP 16526]
+[New LWP 16519]
+[New LWP 16515]
+[New LWP 16514]
+[New LWP 16513]
+[New LWP 16512]
+[New LWP 16511]
+[New LWP 16510]
+[New LWP 16509]
+warning: process 16508 is already traced by process 16535
+warning: process 16508 is already traced by process 16535
+warning: process 16508 is already traced by process 16535
+ptrace: Operation not permitted.ptrace: Operation not permitted.ptrace: Operation not permitted.
+
+
+No stack.
+No stack.No stack.
+
+The program is not being run.
+The program is not being run.The program is not being run.
+
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+0x00007f28206ae6a2 in ?? () from /lib64/libc.so.6
+#0  0x00007f28206ae6a2 in ?? () from /lib64/libc.so.6
+#1  0x00007f28206a315c in ?? () from /lib64/libc.so.6
+#2  0x00007f28206a31a1 in ?? () from /lib64/libc.so.6
+#3  0x00007f282070f44b in wait4 () from /lib64/libc.so.6
+#4  0x00007f27d802c3d3 in ggml_print_backtrace () from /usr/lib64/ollama/libggml-base.so.0
+#5  0x00007f27d802c586 in ggml_abort () from /usr/lib64/ollama/libggml-base.so.0
+#6  0x00007f27af541d95 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from /usr/lib64/ollama/libggml-cuda.so
+#7  0x00007f27af542796 in ?? () from /usr/lib64/ollama/libggml-cuda.so
+time=2026-01-04T07:20:39.743-06:00 level=INFO source=server.go:1381 msg="waiting for server to become available" status="llm server not responding"
+#8  0x00000000004c7544 in ?? ()
+#9  0x00000000000004c0 in ?? ()
+#10 0x000000c000582e00 in ?? ()
+#11 0x00000000004c58ea in ?? ()
+#12 0x00000000004ca37f in ?? ()
+#13 0x00007fff47f36328 in ?? ()
+#14 0x00000000004ca37f in ?? ()
+#15 0x000000000230acc0 in ?? ()
+#16 0x0000000000000007 in ?? ()
+#17 0x00000000004c57e5 in ?? ()
+#18 0x00000000004c576f in ?? ()
+#19 0x00007f2800000007 in ?? ()
+#20 0x00007fff47f36478 in ?? ()
+#21 0x000000000000000a in ?? ()
+#22 0x0000000000000007 in ?? ()
+#23 0x00007fff47f36478 in ?? ()
+#24 0x00007f282063c16e in ?? () from /lib64/libc.so.6
+#25 0x00007f282063c229 in __libc_start_main () from /lib64/libc.so.6
+#26 0x0000000000442775 in ?? ()
+SIGABRT: abort
+PC=0x7f28206a84cc m=9 sigcode=18446744073709551610
+signal arrived during cgo execution
+
+goroutine 22 gp=0xc000582fc0 m=9 mp=0xc000580808 [syscall]:
+runtime.cgocall(0x1207370, 0xc0003fbbb0)
+	/usr/lib/go/src/runtime/cgocall.go:167 +0x4b fp=0xc0003fbb88 sp=0xc0003fbb50 pc=0x4bc36b
+github.com/ollama/ollama/ml/backend/ggml._Cfunc_ggml_backend_tensor_set(0x7f27b800d260, 0xc000630000, 0x2ae0000, 0x20000)
+	_cgo_gotypes.go:1095 +0x3e fp=0xc0003fbbb0 sp=0xc0003fbb88 pc=0x8f881e
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3.3(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613 +0xb9f fp=0xc0003fbf78 sp=0xc0003fbbb0 pc=0x9039df
+golang.org/x/sync/errgroup.(*Group).Go.func1()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:93 +0x50 fp=0xc0003fbfe0 sp=0xc0003fbf78 pc=0x82ded0
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0003fbfe8 sp=0xc0003fbfe0 pc=0x4c78a1
+created by golang.org/x/sync/errgroup.(*Group).Go in goroutine 11
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:78 +0x95
+
+goroutine 1 gp=0xc000002380 m=nil [IO wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000805790 sp=0xc000805770 pc=0x4bf7ee
+runtime.netpollblock(0xc00050f7e0?, 0x454a86?, 0x0?)
+	/usr/lib/go/src/runtime/netpoll.go:575 +0xf7 fp=0xc0008057c8 sp=0xc000805790 pc=0x483597
+internal/poll.runtime_pollWait(0x7f2820abb400, 0x72)
+	/usr/lib/go/src/runtime/netpoll.go:351 +0x85 fp=0xc0008057e8 sp=0xc0008057c8 pc=0x4be9c5
+internal/poll.(*pollDesc).wait(0xc0004b5300?, 0x900000036?, 0x0)
+	/usr/lib/go/src/internal/poll/fd_poll_runtime.go:84 +0x27 fp=0xc000805810 sp=0xc0008057e8 pc=0x5474c7
+internal/poll.(*pollDesc).waitRead(...)
+	/usr/lib/go/src/internal/poll/fd_poll_runtime.go:89
+internal/poll.(*FD).Accept(0xc0004b5300)
+	/usr/lib/go/src/internal/poll/fd_unix.go:613 +0x28c fp=0xc0008058b8 sp=0xc000805810 pc=0x54c8ec
+net.(*netFD).accept(0xc0004b5300)
+	/usr/lib/go/src/net/fd_unix.go:161 +0x29 fp=0xc000805970 sp=0xc0008058b8 pc=0x5b6d69
+net.(*TCPListener).accept(0xc00041a400)
+	/usr/lib/go/src/net/tcpsock_posix.go:159 +0x1b fp=0xc0008059c0 sp=0xc000805970 pc=0x5cc45b
+net.(*TCPListener).Accept(0xc00041a400)
+	/usr/lib/go/src/net/tcpsock.go:380 +0x30 fp=0xc0008059f0 sp=0xc0008059c0 pc=0x5cb2f0
+net/http.(*onceCloseListener).Accept(0xc0004ba3f0?)
+	<autogenerated>:1 +0x24 fp=0xc000805a08 sp=0xc0008059f0 pc=0x7ee084
+net/http.(*Server).Serve(0xc0001f7700, {0x191e528, 0xc00041a400})
+	/usr/lib/go/src/net/http/server.go:3463 +0x30c fp=0xc000805b38 sp=0xc000805a08 pc=0x7c5a6c
+github.com/ollama/ollama/runner/ollamarunner.Execute({0xc0000360a0, 0x4, 0x4})
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1441 +0x954 fp=0xc000805d08 sp=0xc000805b38 pc=0x9e9a34
+github.com/ollama/ollama/runner.Execute({0xc000036080?, 0x0?, 0x0?})
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/runner.go:20 +0xc9 fp=0xc000805d30 sp=0xc000805d08 pc=0x9ea329
+github.com/ollama/ollama/cmd.NewCLI.func2(0xc0001f7400?, {0x17347fa?, 0x4?, 0x17347fe?})
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/cmd/cmd.go:1844 +0x45 fp=0xc000805d58 sp=0xc000805d30 pc=0x119ef25
+github.com/spf13/cobra.(*Command).execute(0xc0004bd508, {0xc0004ad900, 0x5, 0x5})
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/github.com/spf13/cobra/command.go:940 +0x88a fp=0xc000805e78 sp=0xc000805d58 pc=0x6304ea
+github.com/spf13/cobra.(*Command).ExecuteC(0xc000152f08)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/github.com/spf13/cobra/command.go:1068 +0x398 fp=0xc000805f30 sp=0xc000805e78 pc=0x630d18
+github.com/spf13/cobra.(*Command).Execute(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/github.com/spf13/cobra/command.go:992
+github.com/spf13/cobra.(*Command).ExecuteContext(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/github.com/spf13/cobra/command.go:985
+main.main()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/main.go:12 +0x4d fp=0xc000805f50 sp=0xc000805f30 pc=0x119fa0d
+runtime.main()
+	/usr/lib/go/src/runtime/proc.go:285 +0x29d fp=0xc000805fe0 sp=0xc000805f50 pc=0x48addd
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000805fe8 sp=0xc000805fe0 pc=0x4c78a1
+
+goroutine 2 gp=0xc000002e00 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000084fa8 sp=0xc000084f88 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.forcegchelper()
+	/usr/lib/go/src/runtime/proc.go:373 +0xb3 fp=0xc000084fe0 sp=0xc000084fa8 pc=0x48b113
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000084fe8 sp=0xc000084fe0 pc=0x4c78a1
+created by runtime.init.7 in goroutine 1
+	/usr/lib/go/src/runtime/proc.go:361 +0x1a
+
+goroutine 3 gp=0xc000003340 m=nil [GC sweep wait]:
+runtime.gopark(0x1?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000085780 sp=0xc000085760 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.bgsweep(0xc000050080)
+	/usr/lib/go/src/runtime/mgcsweep.go:323 +0xdf fp=0xc0000857c8 sp=0xc000085780 pc=0x474e9f
+runtime.gcenable.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:212 +0x25 fp=0xc0000857e0 sp=0xc0000857c8 pc=0x468e85
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0000857e8 sp=0xc0000857e0 pc=0x4c78a1
+created by runtime.gcenable in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:212 +0x66
+
+goroutine 4 gp=0xc000003500 m=nil [GC scavenge wait]:
+runtime.gopark(0x272378?, 0x223ab764?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000085f78 sp=0xc000085f58 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.(*scavengerState).park(0x2309b60)
+	/usr/lib/go/src/runtime/mgcscavenge.go:425 +0x49 fp=0xc000085fa8 sp=0xc000085f78 pc=0x472909
+runtime.bgscavenge(0xc000050080)
+	/usr/lib/go/src/runtime/mgcscavenge.go:658 +0x59 fp=0xc000085fc8 sp=0xc000085fa8 pc=0x472eb9
+runtime.gcenable.gowrap2()
+	/usr/lib/go/src/runtime/mgc.go:213 +0x25 fp=0xc000085fe0 sp=0xc000085fc8 pc=0x468e25
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000085fe8 sp=0xc000085fe0 pc=0x4c78a1
+created by runtime.gcenable in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:213 +0xa5
+
+goroutine 5 gp=0xc000003dc0 m=nil [finalizer wait]:
+runtime.gopark(0x49a0b5?, 0x4607e5?, 0xb8?, 0x1?, 0xc000002380?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000084620 sp=0xc000084600 pc=0x4bf7ee
+runtime.runFinalizers()
+	/usr/lib/go/src/runtime/mfinal.go:210 +0x107 fp=0xc0000847e0 sp=0xc000084620 pc=0x467d87
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0000847e8 sp=0xc0000847e0 pc=0x4c78a1
+created by runtime.createfing in goroutine 1
+	/usr/lib/go/src/runtime/mfinal.go:172 +0x3d
+
+goroutine 6 gp=0xc0001d68c0 m=nil [cleanup wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000086768 sp=0xc000086748 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.(*cleanupQueue).dequeue(0x230a4c0)
+	/usr/lib/go/src/runtime/mcleanup.go:439 +0xc5 fp=0xc0000867a0 sp=0xc000086768 pc=0x464fa5
+runtime.runCleanups()
+	/usr/lib/go/src/runtime/mcleanup.go:635 +0x45 fp=0xc0000867e0 sp=0xc0000867a0 pc=0x465665
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0000867e8 sp=0xc0000867e0 pc=0x4c78a1
+created by runtime.(*cleanupQueue).createGs in goroutine 1
+	/usr/lib/go/src/runtime/mcleanup.go:589 +0xa5
+
+goroutine 7 gp=0xc0001d7340 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545f0a8314?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000086f38 sp=0xc000086f18 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc000086fc8 sp=0xc000086f38 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc000086fe0 sp=0xc000086fc8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000086fe8 sp=0xc000086fe0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 18 gp=0xc000504000 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545790087d?, 0x0?, 0x0?, 0x0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000080738 sp=0xc000080718 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc0000807c8 sp=0xc000080738 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc0000807e0 sp=0xc0000807c8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0000807e8 sp=0xc0000807e0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 34 gp=0xc000102380 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545f0b29ec?, 0x3?, 0xa8?, 0x3a?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc0003f6f38 sp=0xc0003f6f18 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc0003f6fc8 sp=0xc0003f6f38 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc0003f6fe0 sp=0xc0003f6fc8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0003f6fe8 sp=0xc0003f6fe0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 35 gp=0xc000102540 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545f0a9062?, 0x3?, 0xb9?, 0x33?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000118f38 sp=0xc000118f18 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc000118fc8 sp=0xc000118f38 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc000118fe0 sp=0xc000118fc8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000118fe8 sp=0xc000118fe0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 36 gp=0xc000102700 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545ce3b5c6?, 0x3?, 0x3a?, 0x36?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000082738 sp=0xc000082718 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc0000827c8 sp=0xc000082738 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc0000827e0 sp=0xc0000827c8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0000827e8 sp=0xc0000827e0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 37 gp=0xc0001028c0 m=nil [GC worker (idle)]:
+runtime.gopark(0x137545f06f348?, 0x2?, 0x74?, 0xf2?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000117738 sp=0xc000117718 pc=0x4bf7ee
+runtime.gcBgMarkWorker(0xc0000b7880)
+	/usr/lib/go/src/runtime/mgc.go:1463 +0xeb fp=0xc0001177c8 sp=0xc000117738 pc=0x46b56b
+runtime.gcBgMarkStartWorkers.gowrap1()
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x25 fp=0xc0001177e0 sp=0xc0001177c8 pc=0x46b445
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0001177e8 sp=0xc0001177e0 pc=0x4c78a1
+created by runtime.gcBgMarkStartWorkers in goroutine 1
+	/usr/lib/go/src/runtime/mgc.go:1373 +0x105
+
+goroutine 8 gp=0xc000582540 m=nil [sync.WaitGroup.Wait]:
+runtime.gopark(0x0?, 0x0?, 0x60?, 0xe0?, 0x0?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc000092a90 sp=0xc000092a70 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.semacquire1(0xc00022edd8, 0x0, 0x1, 0x0, 0x19)
+	/usr/lib/go/src/runtime/sema.go:192 +0x21d fp=0xc000092af8 sp=0xc000092a90 pc=0x49eb1d
+sync.runtime_SemacquireWaitGroup(0x0?, 0x0?)
+	/usr/lib/go/src/runtime/sema.go:114 +0x2e fp=0xc000092b30 sp=0xc000092af8 pc=0x4c120e
+sync.(*WaitGroup).Wait(0xc00022edd0)
+	/usr/lib/go/src/sync/waitgroup.go:206 +0x85 fp=0xc000092b58 sp=0xc000092b30 pc=0x4d3505
+github.com/ollama/ollama/runner/ollamarunner.(*Server).run(0xc00022ed20, {0x1920bc0, 0xc0004ad9a0})
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:441 +0x45 fp=0xc000092fb8 sp=0xc000092b58 pc=0x9e04a5
+github.com/ollama/ollama/runner/ollamarunner.Execute.gowrap1()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1418 +0x28 fp=0xc000092fe0 sp=0xc000092fb8 pc=0x9e9ca8
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000092fe8 sp=0xc000092fe0 pc=0x4c78a1
+created by github.com/ollama/ollama/runner/ollamarunner.Execute in goroutine 1
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1418 +0x4c9
+
+goroutine 9 gp=0xc000582700 m=nil [sync.Cond.Wait]:
+runtime.gopark(0x0?, 0xe7791f701?, 0x40?, 0x99?, 0x547960?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc00055fa98 sp=0xc00055fa78 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+sync.runtime_notifyListWait(0xc00052c150, 0x6)
+	/usr/lib/go/src/runtime/sema.go:606 +0x159 fp=0xc00055fae8 sp=0xc00055fa98 pc=0x4c1439
+sync.(*Cond).Wait(0xc000138400?)
+	/usr/lib/go/src/sync/cond.go:71 +0x73 fp=0xc00055fb20 sp=0xc00055fae8 pc=0x4d1733
+net/http.(*connReader).abortPendingRead(0xc00052c080)
+	/usr/lib/go/src/net/http/server.go:750 +0x96 fp=0xc00055fb70 sp=0xc00055fb20 pc=0x7ba836
+net/http.(*response).finishRequest(0xc00011c000)
+	/usr/lib/go/src/net/http/server.go:1712 +0x87 fp=0xc00055fb90 sp=0xc00055fb70 pc=0x7bf407
+net/http.(*conn).serve(0xc0004ba3f0, {0x1920b88, 0xc0005193b0})
+	/usr/lib/go/src/net/http/server.go:2116 +0x6a5 fp=0xc00055ffb8 sp=0xc00055fb90 pc=0x7c01e5
+net/http.(*Server).Serve.gowrap3()
+	/usr/lib/go/src/net/http/server.go:3493 +0x28 fp=0xc00055ffe0 sp=0xc00055ffb8 pc=0x7c5e68
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc00055ffe8 sp=0xc00055ffe0 pc=0x4c78a1
+created by net/http.(*Server).Serve in goroutine 1
+	/usr/lib/go/src/net/http/server.go:3493 +0x485
+
+goroutine 11 gp=0xc000103180 m=nil [sync.WaitGroup.Wait]:
+runtime.gopark(0x300000002?, 0xc0003ced50?, 0x80?, 0xe1?, 0xc000103180?)
+	/usr/lib/go/src/runtime/proc.go:460 +0xce fp=0xc0003cecd8 sp=0xc0003cecb8 pc=0x4bf7ee
+runtime.goparkunlock(...)
+	/usr/lib/go/src/runtime/proc.go:466
+runtime.semacquire1(0xc00023a010, 0x0, 0x1, 0x0, 0x19)
+	/usr/lib/go/src/runtime/sema.go:192 +0x21d fp=0xc0003ced40 sp=0xc0003cecd8 pc=0x49eb1d
+sync.runtime_SemacquireWaitGroup(0x18?, 0x8?)
+	/usr/lib/go/src/runtime/sema.go:114 +0x2e fp=0xc0003ced78 sp=0xc0003ced40 pc=0x4c120e
+sync.(*WaitGroup).Wait(0xc00023a008)
+	/usr/lib/go/src/sync/waitgroup.go:206 +0x85 fp=0xc0003ceda0 sp=0xc0003ced78 pc=0x4d3505
+golang.org/x/sync/errgroup.(*Group).Wait(0xc00023a000)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:56 +0x1e fp=0xc0003cedc0 sp=0xc0003ceda0 pc=0x82dd7e
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load(0xc0000e36b0, {0x1920c68, 0x23d5ee0}, 0xc000056010)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:640 +0x7e7 fp=0xc0003cef70 sp=0xc0003cedc0 pc=0x902d27
+github.com/ollama/ollama/runner/ollamarunner.(*Server).loadModel(0xc00022ed20)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1247 +0x92 fp=0xc0003cefc8 sp=0xc0003cef70 pc=0x9e7732
+github.com/ollama/ollama/runner/ollamarunner.(*Server).load.gowrap2()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1335 +0x25 fp=0xc0003cefe0 sp=0xc0003cefc8 pc=0x9e8585
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0003cefe8 sp=0xc0003cefe0 pc=0x4c78a1
+created by github.com/ollama/ollama/runner/ollamarunner.(*Server).load in goroutine 9
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/runner/ollamarunner/runner.go:1335 +0x60a
+
+goroutine 138 gp=0xc000582e00 m=0 mp=0x230cae0 [syscall]:
+runtime.cgocall(0x1207370, 0xc0003d1bb0)
+	/usr/lib/go/src/runtime/cgocall.go:167 +0x4b fp=0xc0003d1b88 sp=0xc0003d1b50 pc=0x4bc36b
+github.com/ollama/ollama/ml/backend/ggml._Cfunc_ggml_backend_tensor_set(0x7f27b8016670, 0xc0007a8000, 0x320000, 0x20000)
+	_cgo_gotypes.go:1095 +0x3e fp=0xc0003d1bb0 sp=0xc0003d1b88 pc=0x8f881e
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3.3(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613 +0xb9f fp=0xc0003d1f78 sp=0xc0003d1bb0 pc=0x9039df
+golang.org/x/sync/errgroup.(*Group).Go.func1()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:93 +0x50 fp=0xc0003d1fe0 sp=0xc0003d1f78 pc=0x82ded0
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc0003d1fe8 sp=0xc0003d1fe0 pc=0x4c78a1
+created by golang.org/x/sync/errgroup.(*Group).Go in goroutine 11
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:78 +0x95
+
+goroutine 149 gp=0xc000583180 m=12 mp=0xc000101808 [syscall]:
+runtime.cgocall(0x1207370, 0xc000095bb0)
+	/usr/lib/go/src/runtime/cgocall.go:167 +0x4b fp=0xc000095b88 sp=0xc000095b50 pc=0x4bc36b
+github.com/ollama/ollama/ml/backend/ggml._Cfunc_ggml_backend_tensor_set(0x7f27b8016500, 0xc000788000, 0x2c0000, 0x20000)
+	_cgo_gotypes.go:1095 +0x3e fp=0xc000095bb0 sp=0xc000095b88 pc=0x8f881e
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3.3(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613 +0xb9f fp=0xc000095f78 sp=0xc000095bb0 pc=0x9039df
+golang.org/x/sync/errgroup.(*Group).Go.func1()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:93 +0x50 fp=0xc000095fe0 sp=0xc000095f78 pc=0x82ded0
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000095fe8 sp=0xc000095fe0 pc=0x4c78a1
+created by golang.org/x/sync/errgroup.(*Group).Go in goroutine 11
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:78 +0x95
+
+goroutine 119 gp=0xc000583340 m=7 mp=0xc000580008 [syscall]:
+runtime.cgocall(0x1207370, 0xc000093bb0)
+	/usr/lib/go/src/runtime/cgocall.go:167 +0x4b fp=0xc000093b88 sp=0xc000093b50 pc=0x4bc36b
+github.com/ollama/ollama/ml/backend/ggml._Cfunc_ggml_backend_tensor_set(0x7f27b80167e0, 0xc0007c8000, 0x140000, 0x20000)
+	_cgo_gotypes.go:1095 +0x3e fp=0xc000093bb0 sp=0xc000093b88 pc=0x8f881e
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3.3(...)
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613
+github.com/ollama/ollama/ml/backend/ggml.(*Backend).Load.func3()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/ml/backend/ggml/ggml.go:613 +0xb9f fp=0xc000093f78 sp=0xc000093bb0 pc=0x9039df
+golang.org/x/sync/errgroup.(*Group).Go.func1()
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:93 +0x50 fp=0xc000093fe0 sp=0xc000093f78 pc=0x82ded0
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc000093fe8 sp=0xc000093fe0 pc=0x4c78a1
+created by golang.org/x/sync/errgroup.(*Group).Go in goroutine 11
+	/var/tmp/portage/sci-ml/ollama-9999/work/ollama-9999/vendor/golang.org/x/sync/errgroup/errgroup.go:78 +0x95
+
+goroutine 110 gp=0xc0001d7880 m=nil [runnable]:
+net/http.(*connReader).startBackgroundRead.gowrap2()
+	/usr/lib/go/src/net/http/server.go:698 fp=0xc00024ffe0 sp=0xc00024ffd8 pc=0x7ba560
+runtime.goexit({})
+	/usr/lib/go/src/runtime/asm_amd64.s:1693 +0x1 fp=0xc00024ffe8 sp=0xc00024ffe0 pc=0x4c78a1
+created by net/http.(*connReader).startBackgroundRead in goroutine 9
+	/usr/lib/go/src/net/http/server.go:698 +0xb6
+
+rax    0x0
+rbx    0x408e
+rcx    0x7f28206a84cc
+rdx    0x6
+rdi    0x407c
+rsi    0x408e
+rbp    0x7f27afb38575
+rsp    0x7f27621fe240
+r8     0x0
+r9     0x0
+r10    0x0
+r11    0x246
+r12    0x5e
+r13    0x6
+r14    0x7f27d24983a7
+r15    0x2c5
+rip    0x7f28206a84cc
+rflags 0x246
+cs     0x33
+fs     0x0
+gs     0x0
+[Inferior 1 (process 16508) detached]
+time=2026-01-04T07:20:39.918-06:00 level=ERROR source=server.go:302 msg="llama runner terminated" error="exit status 2"
+time=2026-01-04T07:20:39.994-06:00 level=ERROR source=sched.go:523 msg="error loading llama server" error="llama runner process has terminated: CUDA error"
+time=2026-01-04T07:20:39.994-06:00 level=DEBUG source=sched.go:525 msg="triggering expiration for failed load" runner.name=registry.ollama.ai/library/nomic-embed-text:latest runner.inference="[{ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Library:CUDA}]" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6 runner.num_ctx=8192
+time=2026-01-04T07:20:39.994-06:00 level=DEBUG source=sched.go:311 msg="runner expired event received" runner.name=registry.ollama.ai/library/nomic-embed-text:latest runner.inference="[{ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Library:CUDA}]" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6 runner.num_ctx=8192
+time=2026-01-04T07:20:39.994-06:00 level=DEBUG source=sched.go:326 msg="got lock to unload expired event" runner.name=registry.ollama.ai/library/nomic-embed-text:latest runner.inference="[{ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Library:CUDA}]" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6 runner.num_ctx=8192
+time=2026-01-04T07:20:39.994-06:00 level=DEBUG source=sched.go:349 msg="starting background wait for VRAM recovery" runner.name=registry.ollama.ai/library/nomic-embed-text:latest runner.inference="[{ID:GPU-81cc0f98-96b6-0d33-bfa1-5989f1d84393 Library:CUDA}]" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6 runner.num_ctx=8192
+time=2026-01-04T07:20:39.994-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+[GIN] 2026/01/04 - 07:20:39 | 500 |  1.910969351s |       127.0.0.1 | POST     "/api/embed"
+time=2026-01-04T07:20:40.004-06:00 level=DEBUG source=runner.go:312 msg="existing runner discovery took" duration=10.246006ms
+time=2026-01-04T07:20:40.004-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:40.005-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 34937"
+time=2026-01-04T07:20:40.005-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:40.197-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=192.65477ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:40.197-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=203.090199ms
+time=2026-01-04T07:20:40.197-06:00 level=DEBUG source=server.go:1812 msg="stopping llama server" pid=16508
+time=2026-01-04T07:20:40.197-06:00 level=DEBUG source=sched.go:358 msg="runner terminated and removed from list, blocking for VRAM recovery" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6
+time=2026-01-04T07:20:40.448-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:40.449-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:40.449-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 33909"
+time=2026-01-04T07:20:40.449-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:40.644-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=195.286631ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:40.644-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=195.565311ms
+time=2026-01-04T07:20:40.698-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:40.698-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:40.698-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 42147"
+time=2026-01-04T07:20:40.698-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:40.894-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=195.269664ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:40.894-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=195.496645ms
+time=2026-01-04T07:20:40.948-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:40.948-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:40.948-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 37789"
+time=2026-01-04T07:20:40.948-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:41.168-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=220.008986ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:41.168-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=220.197365ms
+time=2026-01-04T07:20:41.198-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:41.198-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:41.198-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 42427"
+time=2026-01-04T07:20:41.198-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:41.439-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=240.713561ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:41.439-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=240.949478ms
+time=2026-01-04T07:20:41.448-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:41.448-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:41.448-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 40795"
+time=2026-01-04T07:20:41.448-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:41.701-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=253.198487ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:41.701-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=253.400769ms
+time=2026-01-04T07:20:41.701-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:41.701-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:41.702-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 37059"
+time=2026-01-04T07:20:41.702-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:41.942-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=240.241435ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:41.942-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=240.388918ms
+time=2026-01-04T07:20:41.948-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:41.948-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:41.948-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 42207"
+time=2026-01-04T07:20:41.948-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:42.192-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=243.929993ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:42.192-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=244.11537ms
+time=2026-01-04T07:20:42.198-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:42.198-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:42.199-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 42365"
+time=2026-01-04T07:20:42.199-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:42.438-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=239.245878ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:42.438-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=239.478769ms
+time=2026-01-04T07:20:42.449-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:42.449-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:42.449-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 36029"
+time=2026-01-04T07:20:42.449-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:42.705-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=255.565265ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:42.705-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=255.769096ms
+time=2026-01-04T07:20:42.705-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:42.705-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:42.705-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 34891"
+time=2026-01-04T07:20:42.705-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:42.951-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=246.070112ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:42.951-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=246.208026ms
+time=2026-01-04T07:20:42.951-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:42.951-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:42.951-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 38833"
+time=2026-01-04T07:20:42.951-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:43.195-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=243.610393ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:43.195-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=243.746881ms
+time=2026-01-04T07:20:43.198-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:43.198-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:43.198-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 39173"
+time=2026-01-04T07:20:43.198-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:43.442-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=244.250204ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:43.442-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=244.425288ms
+time=2026-01-04T07:20:43.448-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:43.448-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:43.449-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 34959"
+time=2026-01-04T07:20:43.449-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:43.709-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=260.375882ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:43.709-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=260.577492ms
+time=2026-01-04T07:20:43.709-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:43.709-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:43.709-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 35413"
+time=2026-01-04T07:20:43.709-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:43.962-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=253.078568ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:43.962-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=253.205184ms
+time=2026-01-04T07:20:43.962-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:43.962-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:43.962-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 37987"
+time=2026-01-04T07:20:43.962-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:44.218-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=255.416466ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:44.218-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=255.540978ms
+time=2026-01-04T07:20:44.218-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:44.218-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:44.218-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 35805"
+time=2026-01-04T07:20:44.218-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:44.475-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=256.958457ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:44.475-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=257.135462ms
+time=2026-01-04T07:20:44.475-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:44.475-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:44.475-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 43005"
+time=2026-01-04T07:20:44.475-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:44.735-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=260.2816ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:44.735-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=260.412461ms
+time=2026-01-04T07:20:44.735-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:44.735-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:44.736-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 44317"
+time=2026-01-04T07:20:44.736-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:44.996-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=260.757095ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:44.996-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=260.891103ms
+time=2026-01-04T07:20:44.996-06:00 level=DEBUG source=runner.go:264 msg="refreshing free memory"
+time=2026-01-04T07:20:44.996-06:00 level=DEBUG source=runner.go:328 msg="unable to refresh all GPUs with existing runners, performing bootstrap discovery"
+time=2026-01-04T07:20:44.997-06:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/bin/ollama runner --ollama-engine --port 37217"
+time=2026-01-04T07:20:44.997-06:00 level=DEBUG source=server.go:430 msg=subprocess OLLAMA_DEBUG=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/bin:/usr/lib/llvm/21/bin:/usr/lib/llvm/20/bin:/opt/cuda/bin:/home/nic/.local/bin:/home/nic/bin LD_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends OLLAMA_LIBRARY_PATH=/usr/lib64/ollama:/usr/lib64/ollama/backends
+time=2026-01-04T07:20:45.198-06:00 level=INFO source=runner.go:464 msg="failure during GPU discovery" OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[] error="failed to finish discovery before timeout"
+time=2026-01-04T07:20:45.198-06:00 level=DEBUG source=runner.go:437 msg="bootstrap discovery took" duration=202.090297ms OLLAMA_LIBRARY_PATH="[/usr/lib64/ollama /usr/lib64/ollama/backends]" extra_envs=map[]
+time=2026-01-04T07:20:45.198-06:00 level=WARN source=runner.go:356 msg="unable to refresh free memory, using old values"
+time=2026-01-04T07:20:45.198-06:00 level=DEBUG source=runner.go:40 msg="overall device VRAM discovery took" duration=202.196458ms
+time=2026-01-04T07:20:45.198-06:00 level=DEBUG source=sched.go:718 msg="gpu VRAM usage didn't recover within timeout" seconds=5.204384955 free_before="8.7 GiB" free_now="8.7 GiB" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6
+time=2026-01-04T07:20:45.199-06:00 level=DEBUG source=sched.go:361 msg="sending an unloaded event" runner.size="567.6 MiB" runner.vram="567.6 MiB" runner.parallel=1 runner.pid=16508 runner.model=/home/nic/.ollama/models/blobs/sha256-970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6
+time=2026-01-04T07:20:45.199-06:00 level=DEBUG source=sched.go:259 msg="ignoring unload event with no pending requests"
